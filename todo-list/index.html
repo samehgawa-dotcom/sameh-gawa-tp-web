@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Application To-Do List réalisée par Sameh Gawa">
+    <title>To-Do List – Sameh Gawa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Ma To-Do List</h1>
+        <p>Organisez vos tâches, elles restent enregistrées dans votre navigateur.</p>
+    </header>
+
+    <main class="app">
+        <!-- Ajout d'une tâche -->
+        <section aria-labelledby="add-title">
+            <h2 id="add-title" class="visually-hidden">Ajouter une tâche</h2>
+            <form id="task-form" class="task-form" novalidate>
+                <label for="task-input" class="visually-hidden">Nouvelle tâche</label>
+                <input type="text" id="task-input" placeholder="Ex. : réviser le cours de bases de données" maxlength="120" autocomplete="off">
+                <button type="submit" class="button">Ajouter</button>
+            </form>
+            <p id="form-error" class="error-message" role="alert"></p>
+        </section>
+
+        <!-- Filtres et liste -->
+        <section aria-labelledby="list-title">
+            <h2 id="list-title" class="visually-hidden">Liste des tâches</h2>
+
+            <div class="toolbar">
+                <p id="remaining-count" class="remaining-count" aria-live="polite">0 tâche restante</p>
+                <div class="filters" role="group" aria-label="Filtrer les tâches">
+                    <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">Toutes</button>
+                    <button type="button" class="filter-button" data-filter="active" aria-pressed="false">Actives</button>
+                    <button type="button" class="filter-button" data-filter="done" aria-pressed="false">Terminées</button>
+                </div>
+            </div>
+
+            <ul id="task-list" class="task-list"></ul>
+            <p id="empty-message" class="empty-message">Aucune tâche à afficher.</p>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Projet réalisé par Sameh Gawa – <a href="../index.html">Retour à l'accueil du TP</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

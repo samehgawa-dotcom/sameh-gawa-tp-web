@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeu Pierre-Feuille-Ciseaux contre l'ordinateur, réalisé par Sameh Gawa">
+    <title>Pierre–Feuille–Ciseaux – Sameh Gawa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="game-header">
+        <h1>Pierre – Feuille – Ciseaux</h1>
+        <p>Le premier à <strong>5 points</strong> gagne la partie !</p>
+    </header>
+
+    <main class="game">
+        <!-- Tableau des scores -->
+        <section class="scoreboard" aria-labelledby="score-title">
+            <h2 id="score-title" class="visually-hidden">Scores</h2>
+            <div class="score-card">
+                <p class="score-label">Vous</p>
+                <p id="player-score" class="score-value">0</p>
+            </div>
+            <p class="score-separator">VS</p>
+            <div class="score-card">
+                <p class="score-label">Ordinateur</p>
+                <p id="computer-score" class="score-value">0</p>
+            </div>
+        </section>
+
+        <!-- Choix du joueur -->
+        <section aria-labelledby="choice-title">
+            <h2 id="choice-title" class="section-title">Faites votre choix</h2>
+            <div class="choices">
+                <button type="button" class="choice-button" data-choice="pierre">
+                    <span class="choice-icon" aria-hidden="true">&#9994;</span>
+                    <span class="choice-name">Pierre</span>
+                </button>
+                <button type="button" class="choice-button" data-choice="feuille">
+                    <span class="choice-icon" aria-hidden="true">&#9995;</span>
+                    <span class="choice-name">Feuille</span>
+                </button>
+                <button type="button" class="choice-button" data-choice="ciseaux">
+                    <span class="choice-icon" aria-hidden="true">&#9996;&#65039;</span>
+                    <span class="choice-name">Ciseaux</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Résultat de la manche -->
+        <section class="round" aria-labelledby="round-title">
+            <h2 id="round-title" class="visually-hidden">Résultat de la manche</h2>
+            <div class="hands">
+                <div class="hand">
+                    <p class="hand-label">Vous</p>
+                    <p id="player-hand" class="hand-icon" aria-hidden="true">?</p>
+                </div>
+                <div class="hand">
+                    <p class="hand-label">Ordinateur</p>
+                    <p id="computer-hand" class="hand-icon" aria-hidden="true">?</p>
+                </div>
+            </div>
+            <p id="round-result" class="round-result" aria-live="polite">Cliquez sur un choix pour commencer.</p>
+            <button type="button" id="reset-button" class="reset-button">Rejouer / Réinitialiser</button>
+        </section>
+
+        <!-- Historique des manches -->
+        <section class="history" aria-labelledby="history-title">
+            <h2 id="history-title" class="section-title">Historique des manches</h2>
+            <ol id="history-list" class="history-list"></ol>
+            <p id="history-empty" class="history-empty">Aucune manche jouée.</p>
+        </section>
+    </main>
+
+    <footer class="game-footer">
+        <p>Projet réalisé par Sameh Gawa – <a href="../index.html">Retour à l'accueil du TP</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

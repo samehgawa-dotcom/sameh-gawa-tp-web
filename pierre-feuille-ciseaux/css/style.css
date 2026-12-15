@@ -1,0 +1,278 @@
+/* ===== Base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(160deg, #1e1b4b, #312e81);
+    color: #f8fafc;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.game-header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+.game-header h1 {
+    font-size: 2.2rem;
+    color: #fde047;
+}
+
+.game {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* ===== Scores ===== */
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.score-card {
+    min-width: 8rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.score-label {
+    font-size: 0.95rem;
+    color: #c7d2fe;
+}
+
+.score-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.score-separator {
+    font-weight: bold;
+    color: #fde047;
+}
+
+/* ===== Choix ===== */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.choice-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    width: 7rem;
+    padding: 1rem 0.5rem;
+    border: 3px solid transparent;
+    border-radius: 1rem;
+    background-color: #ffffff;
+    color: #1e1b4b;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.choice-button:hover,
+.choice-button:focus {
+    transform: translateY(-0.3rem);
+    border-color: #fde047;
+}
+
+.choice-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.choice-icon {
+    font-size: 2.6rem;
+}
+
+/* ===== Manche ===== */
+.round {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.hands {
+    display: flex;
+    gap: 3rem;
+}
+
+.hand-label {
+    color: #c7d2fe;
+}
+
+.hand-icon {
+    font-size: 3.5rem;
+}
+
+/* Animation lancée par JavaScript à chaque manche */
+.hand-icon.shake {
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    25%, 75% {
+        transform: translateY(-0.6rem);
+    }
+    50% {
+        transform: translateY(0.3rem);
+    }
+}
+
+.round-result {
+    font-size: 1.3rem;
+    font-weight: bold;
+    min-height: 2rem;
+}
+
+.round-result.win {
+    color: #86efac;
+}
+
+.round-result.lose {
+    color: #fca5a5;
+}
+
+.round-result.draw {
+    color: #fde047;
+}
+
+/* Animation de victoire / défaite de la partie */
+.round-result.game-over {
+    animation: pop 0.6s ease-out;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.reset-button {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 2rem;
+    background-color: #fde047;
+    color: #1e1b4b;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.reset-button:hover,
+.reset-button:focus {
+    transform: scale(1.05);
+}
+
+/* ===== Historique ===== */
+.history {
+    padding: 1.25rem;
+    border-radius: 1rem;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding-left: 1.5rem;
+    max-height: 14rem;
+    overflow-y: auto;
+}
+
+.history-empty {
+    text-align: center;
+    color: #c7d2fe;
+}
+
+.history-empty.hidden {
+    display: none;
+}
+
+.game-footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.game-footer a {
+    color: #fde047;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 30rem) {
+    .game-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .choices {
+        gap: 0.5rem;
+    }
+
+    .choice-button {
+        width: 100%;
+        padding: 0.75rem 0.25rem;
+    }
+
+    .choice-icon {
+        font-size: 2rem;
+    }
+
+    .score-card {
+        min-width: 6rem;
+    }
+
+    .hands {
+        gap: 2rem;
+    }
+}

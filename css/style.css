@@ -1,0 +1,95 @@
+/* ===== Page d'accueil du TP ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f4f9;
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+main h2 {
+    margin-bottom: 1.5rem;
+    color: #1e3a8a;
+}
+
+.project-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+}
+
+.project-list a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    height: 100%;
+    padding: 1.25rem;
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    border-left: 0.35rem solid #2563eb;
+    box-shadow: 0 0.2rem 0.6rem rgba(0, 0, 0, 0.08);
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-list a:hover,
+.project-list a:focus {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.project-number {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #2563eb;
+    text-transform: uppercase;
+}
+
+.project-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+@media (max-width: 30rem) {
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+}

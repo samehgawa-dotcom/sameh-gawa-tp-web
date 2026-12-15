@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convertisseur d'unités et de devises réalisé par Sameh Gawa">
+    <title>Convertisseur – Sameh Gawa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Convertisseur</h1>
+        <p>Longueurs, masses, températures et devises.</p>
+    </header>
+
+    <main class="converter">
+        <!-- Choix de la catégorie -->
+        <section aria-labelledby="category-title">
+            <h2 id="category-title" class="section-title">Catégorie</h2>
+            <div class="categories" role="group" aria-label="Choisir une catégorie">
+                <button type="button" class="category-button active" data-category="length" aria-pressed="true">Longueur</button>
+                <button type="button" class="category-button" data-category="mass" aria-pressed="false">Masse</button>
+                <button type="button" class="category-button" data-category="temperature" aria-pressed="false">Température</button>
+                <button type="button" class="category-button" data-category="currency" aria-pressed="false">Devises</button>
+            </div>
+        </section>
+
+        <!-- Formulaire de conversion -->
+        <section aria-labelledby="conversion-title">
+            <h2 id="conversion-title" class="section-title">Conversion</h2>
+            <form id="converter-form" class="converter-form" novalidate>
+                <div class="form-group">
+                    <label for="value-input">Valeur à convertir</label>
+                    <input type="text" id="value-input" inputmode="decimal" placeholder="Ex. : 12,5" autocomplete="off">
+                </div>
+
+                <div class="units-row">
+                    <div class="form-group">
+                        <label for="from-unit">De</label>
+                        <select id="from-unit"></select>
+                    </div>
+
+                    <button type="button" id="swap-button" class="swap-button" aria-label="Inverser les deux unités">&#8644;</button>
+
+                    <div class="form-group">
+                        <label for="to-unit">Vers</label>
+                        <select id="to-unit"></select>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Résultat mis à jour automatiquement -->
+            <div class="result-box" aria-live="polite">
+                <p id="result" class="result">Saisissez une valeur.</p>
+                <p id="error-message" class="error-message"></p>
+            </div>
+
+            <p id="currency-note" class="note hidden">
+                Taux de change fixes et indicatifs (saisis dans le code), à ne pas utiliser pour de vraies opérations.
+            </p>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Projet réalisé par Sameh Gawa – <a href="../index.html">Retour à l'accueil du TP</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

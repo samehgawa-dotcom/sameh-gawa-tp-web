@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV en ligne de Sameh Gawa, étudiant en L2 BIS à l'ESEN La Manouba">
+    <title>Sameh Gawa – CV / Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Barre de navigation avec liens d'ancrage -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="#accueil" class="logo">Sameh Gawa</a>
+            <ul class="nav-links">
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Mode sombre</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- En-tête : photo et présentation -->
+        <section id="accueil" class="hero">
+            <img src="images/photo.jpg" alt="Photo de Sameh Gawa" class="hero-photo" width="500" height="550">
+            <div class="hero-text">
+                <p class="hero-hello">Bonjour, je suis</p>
+                <h1>Sameh Gawa</h1>
+                <p class="hero-role">Étudiant en 2<sup>e</sup> année Business Information Systems (BIS)</p>
+                <p>
+                    Étudiant à l'École Supérieure de l'Économie Numérique (ESEN) de La Manouba,
+                    je m'intéresse au développement web et aux systèmes d'information au service de l'entreprise.
+                    Motivé et curieux, je cherche à développer mes compétences à travers des projets concrets.
+                </p>
+                <a href="#contact" class="button">Me contacter</a>
+            </div>
+        </section>
+
+        <!-- Formation -->
+        <section id="formation" class="section">
+            <h2>Formation</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <p class="timeline-date">2025 – aujourd'hui</p>
+                    <h3>Licence en Business Information Systems (BIS)</h3>
+                    <p>École Supérieure de l'Économie Numérique (ESEN) – La Manouba</p>
+                    <p>Actuellement en 2<sup>e</sup> année.</p>
+                </article>
+                <article class="timeline-item">
+                    <p class="timeline-date">2025</p>
+                    <h3>Baccalauréat Économie et Gestion</h3>
+                    <p>Menzel Temime, Tunisie</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Expériences / stages -->
+        <section id="experience" class="section">
+            <h2>Expérience</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <p class="timeline-date">Été 2026</p>
+                    <h3>Stage d'été</h3>
+                    <p class="company">VTL Group</p>
+                    <p>
+                        Stage effectué à la fin de la 1<sup>re</sup> année : découverte du fonctionnement
+                        de l'entreprise et de ses outils, et participation aux tâches de l'équipe.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Compétences (barres animées en JavaScript) -->
+        <section id="competences" class="section">
+            <h2>Compétences</h2>
+            <div class="skills-grid">
+                <article class="skills-card">
+                    <h3>Développement web &amp; bases de données</h3>
+                    <ul class="skill-list">
+                        <li class="skill">
+                            <span class="skill-name">HTML</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="80"></span></span>
+                        </li>
+                        <li class="skill">
+                            <span class="skill-name">CSS</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="75"></span></span>
+                        </li>
+                        <li class="skill">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="65"></span></span>
+                        </li>
+                        <li class="skill">
+                            <span class="skill-name">SQL</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="70"></span></span>
+                        </li>
+                    </ul>
+                </article>
+                <article class="skills-card">
+                    <h3>Bureautique</h3>
+                    <ul class="skill-list">
+                        <li class="skill">
+                            <span class="skill-name">Word</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="85"></span></span>
+                        </li>
+                        <li class="skill">
+                            <span class="skill-name">PowerPoint</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="85"></span></span>
+                        </li>
+                        <li class="skill">
+                            <span class="skill-name">Excel</span>
+                            <span class="skill-bar"><span class="skill-fill" data-level="75"></span></span>
+                        </li>
+                    </ul>
+                </article>
+                <article class="skills-card">
+                    <h3>Langues</h3>
+                    <ul class="language-list">
+                        <li><strong>Arabe</strong> : langue maternelle</li>
+                        <li><strong>Français</strong> : courant</li>
+                        <li><strong>Anglais</strong> : bon niveau</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projets -->
+        <section id="projets" class="section">
+            <h2>Projets</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Site du restaurant Dar El Bahr</h3>
+                    <p>Site vitrine responsive avec menu hamburger, carte des plats et formulaire de réservation.</p>
+                    <a href="../restaurant/index.html">Voir le projet</a>
+                </article>
+                <article class="project-card">
+                    <h3>To-Do List</h3>
+                    <p>Gestion de tâches avec filtres, modification et sauvegarde dans le localStorage.</p>
+                    <a href="../todo-list/index.html">Voir le projet</a>
+                </article>
+                <article class="project-card">
+                    <h3>Convertisseur</h3>
+                    <p>Conversion de longueurs, masses, températures et devises (TND, EUR, USD).</p>
+                    <a href="../convertisseur/index.html">Voir le projet</a>
+                </article>
+                <article class="project-card">
+                    <h3>Pierre–Feuille–Ciseaux</h3>
+                    <p>Jeu contre l'ordinateur avec scores, historique des manches et partie en 5 points.</p>
+                    <a href="../pierre-feuille-ciseaux/index.html">Voir le projet</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact avec validation côté client -->
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>Une question ou une proposition de stage ? N'hésitez pas à m'écrire.</p>
+                    <p><strong>E-mail :</strong> <a href="mailto:sameh.gawa@esen.tn">sameh.gawa@esen.tn</a></p>
+                    <p><strong>Ville :</strong> Menzel Temime, Tunisie</p>
+                </div>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="contact-name">Nom complet</label>
+                        <input type="text" id="contact-name" name="name" autocomplete="name">
+                        <p class="error-message" id="contact-name-error"></p>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">E-mail</label>
+                        <input type="email" id="contact-email" name="email" autocomplete="email">
+                        <p class="error-message" id="contact-email-error"></p>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="5"></textarea>
+                        <p class="error-message" id="contact-message-error"></p>
+                    </div>
+                    <button type="submit" class="button">Envoyer</button>
+                    <p class="success-message" id="contact-success" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sameh Gawa – <a href="../index.html">Retour à l'accueil du TP</a></p>
+    </footer>
+
+    <!-- Bouton « retour en haut » (affiché par JavaScript après défilement) -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Retour en haut de la page">&#8593;</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
